@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-<DOCTYPE html>S
+<DOCTYPE html>
 <html>
   <head>
     <title>githubtest</title>
